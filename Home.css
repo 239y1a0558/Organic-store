@@ -1,0 +1,56 @@
+/* Home.css */
+
+.home-container {
+  text-align: center;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  background-color: #e985df; /* light greenish background */
+  min-height: 100vh;
+}
+
+.home-container h1 {
+  color: #e84d52; /* deep green */
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.home-container p {
+  font-size: 1.2rem;
+  color: #f30202;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  border: 2px solid #07eebc;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  width: 220px;
+  background-color: #e8f5e9; /* subtle green card */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(9, 107, 246, 0.1);
+}
+
+.feature-card h3 {
+  color: #dff308; /* darker green */
+  margin-bottom: 0.5rem;
+}
+
+.feature-card p {
+  font-size: 0.95rem;
+  color: #288782;
+}

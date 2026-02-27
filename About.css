@@ -1,0 +1,20 @@
+.about-container {
+  text-align: center;
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+}
+
+.about-container h1 {
+  color: rgb(124, 149, 203);
+}
+
+.about-container p {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
+
+.about-container ul {
+  list-style-type: square;
+  margin-top: 1rem;
+}
+

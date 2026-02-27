@@ -1,0 +1,54 @@
+/* Main container */
+.contact-container {
+  width: 350px;
+  margin: 80px auto;
+  padding: 20px;
+  border: 2px solid #efa1e2;
+  border-radius: 8px;
+  background-color: #0ce881;
+  text-align: center;
+}
+
+/* Heading */
+.contact-container h1 {
+  margin-bottom: 20px;
+  color: #e90bc7;
+}
+
+/* Form layout */
+.contact-container form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Inputs & textarea */
+.contact-container input,
+.contact-container textarea {
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #f9ed08;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* Textarea size */
+.contact-container textarea {
+  resize: none;
+  height: 80px;
+}
+
+/* Button */
+.contact-container button {
+  padding: 10px;
+  background-color: #67c5d5;
+  color: rgb(237, 59, 59);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+/* Button hover */
+.contact-container button:hover {
+  background-color: #885084;
+}

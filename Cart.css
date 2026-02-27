@@ -1,0 +1,19 @@
+.cart-page {
+  min-height: 100vh;
+  background: linear-gradient(to right, #c9ffbf, #ffafbd);
+  padding: 40px;
+  font-family: Arial;
+}
+
+.cart-page h1 {
+  color: #4a148c;
+}
+
+.cart-page button {
+  padding: 10px 20px;
+  background: purple;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
